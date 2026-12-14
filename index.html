@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pocket Arcade — 隱私權政策 / 隐私政策 / Privacy Policy</title>
+  <title>Arcabop — 隱私權政策 / 隐私政策 / Privacy Policy / プライバシーポリシー / Política de privacidad</title>
   <style>
     :root {
       --bg: #f3faf6;
@@ -56,144 +56,109 @@
       text-decoration: none;
     }
     nav a:hover { filter: brightness(0.96); }
-    .edition-box {
-      margin: 12px 0;
-      padding: 12px 14px;
-      border-radius: 12px;
-      background: #f7fcf9;
-      border: 1px solid var(--line);
-    }
-    code {
-      padding: 1px 6px;
-      border-radius: 6px;
-      background: #edf6f1;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.92em;
-    }
     a { color: var(--accent); }
+      main, header, section { min-width: 0; overflow-wrap: anywhere; }
+    section { scroll-margin-top: 12px; }
+    h2 small { display:block; font-weight:500; color:var(--muted); font-size:.92rem; }
+    .top { display:inline-block; margin-top:14px; }
+    a:focus-visible { outline:3px solid currentColor; outline-offset:3px; }
+    @media (max-width:480px) { body{padding:12px 10px 40px} header, section {padding:18px 16px} h1{font-size:1.45rem} nav a{padding:10px 12px} }
   </style>
 </head>
 <body>
   <main>
-    <header>
-      <h1>Pocket Arcade 隱私權政策 / Privacy Policy</h1>
-      <p class="meta">最後更新日期 / 最后更新 / Last updated: 2026-12-10</p>
-      <nav aria-label="Language jump links">
-        <a href="#zh-tw">繁體中文</a>
-        <a href="#zh-cn">简体中文</a>
-        <a href="#en">English</a>
+    <header id="top">
+      <h1>Arcabop 隱私權政策 / <span lang="en">Privacy Policy</span></h1>
+      <p class="meta">Omni One · Android · <time datetime="2026-12-14">2026-12-14</time></p>
+      <nav aria-label="選擇語言 / Languages">
+        <a lang="zh-Hant" href="#zh-tw">繁體中文</a>
+        <a lang="zh-Hans" href="#zh-cn">简体中文</a>
+        <a lang="en" href="#en">English</a>
+        <a lang="ja" href="#ja">日本語</a>
+        <a lang="es" href="#es">Español</a>
       </nav>
+      <p class="meta">Google Play · <code>com.omnione.arcabop</code><br>TapTap · <code>com.pocketarcade.taptap</code></p>
+      <a href="mailto:omnione111.co@gmail.com">omnione111.co@gmail.com</a>
     </header>
 
     <section id="zh-tw" lang="zh-Hant">
-      <h2>繁體中文</h2>
-      <p>Pocket Arcade 是一款以離線單機遊玩為核心的小遊戲合輯。我們不要求建立使用者帳號，也不營運後端伺服器收集您的個人資料。</p>
-
-      <h3>1. 僅儲存在您裝置本機的資料</h3>
-      <ul>
-        <li><strong>遊戲進度與紀錄</strong>：通關關卡、獲得星數、最高紀錄、每日挑戰連勝紀錄、成就徽章，皆僅儲存於您裝置的本機空間（<code>localStorage</code>）。</li>
-        <li><strong>偏好設定</strong>：顯示語言、音效、背景音樂、觸覺回饋、收藏清單，僅供本機使用。</li>
-        <li><strong>手動存檔備份</strong>：您可在「設定」匯出或匯入 JSON 備份檔。檔案完全由您自行保管；除非您主動分享，本應用程式不會將備份檔傳送至任何外部位置。</li>
-        <li><strong>Android 系統備份</strong>：Android 版本啟用標準 <code>allowBackup</code>，若您的系統已開啟裝置備份，作業系統可能會備份本機存檔。您隨時可清除應用程式資料或移除 App 來刪除所有本機資料。</li>
-      </ul>
-
-      <h3>2. 我們不收集的資料</h3>
-      <p>本應用程式不要求註冊登入，不收集姓名、電子郵件、電話、通訊錄、精確位置、相機、麥克風或相片存取權限，亦未整合第三方分析（Analytics）、當機回報或跨 App 追蹤 SDK。</p>
-
-      <h3>3. 商店版本差異</h3>
-      <div class="edition-box">
-        <p><strong>Google Play 版（<code>com.pocketarcade.app</code>）</strong></p>
-        <ul>
-          <li><strong>應用程式內購買</strong>：使用 Google Play Billing Library 提供一次性內購（例如「解鎖全部關卡」）。付款與交易資料由 Google Play 直接處理，本應用程式無法取得您的付款卡號。為支援離線使用已購項目，本應用程式會在裝置私有空間（<code>SharedPreferences</code>）快取經簽章驗證的購買收據，並於開啟或回到前景時向 Google Play 確認最新狀態。詳見 <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google 隱私權政策</a>。</li>
-          <li><strong>廣告（預設版本停用）</strong>：預設發佈版本不含廣告，亦未編譯任何廣告 SDK。若未來特定版本啟用廣告，將透過 Google Mobile Ads（AdMob）與 Google UMP 依規定取得同意，並提供「廣告隱私設定」與「移除廣告」選項。</li>
-        </ul>
-      </div>
-      <div class="edition-box">
-        <p><strong>TapTap 版（<code>com.pocketarcade.taptap</code>）</strong></p>
-        <ul>
-          <li>TapTap 版完全不包含 Google Play 內購、任何廣告 SDK、同意管理 SDK 或線上排行榜功能；所有資料僅保留於您的裝置本機，不會主動向外部伺服器傳送資料。</li>
-        </ul>
-      </div>
-
-      <h3>4. 兒童隱私</h3>
-      <p>Pocket Arcade 不會刻意收集任何年齡使用者的個人識別資訊。若家長或監護人對資料處理有任何疑問，歡迎透過下方信箱聯絡我們。</p>
-
-      <h3>5. 聯絡方式</h3>
-      <p>若對本隱私權政策有任何疑問，請來信：<a href="mailto:omnione111.co@gmail.com">omnione111.co@gmail.com</a></p>
+      <h2><small>繁體中文</small>隱私權政策</h2>
+      <p>Arcabop 可離線遊玩，無須註冊。Google Play 封閉測試版和 TapTap 版 1.0.180 均無廣告或應用程式內購買。Google Play 測試版含有付款程式庫，但未啟用購買或查詢收據的功能。</p>
+      <h3>遊戲會保存甚麼？</h3>
+      <p>為了讓你接續遊玩，遊戲會在裝置的應用程式專用空間儲存進度、分數、星星、成就、收藏、挑戰紀錄和偏好設定。Arcabop 不會將這些資料上傳至開發者伺服器，也沒有整合第三方分析、當機回報或跨應用程式追蹤工具。遊玩無須提供姓名、聯絡人、位置、相機或麥克風權限。</p>
+      <h3>備份與分享</h3>
+      <p>Android 可按你的系統設定備份或還原資料。你可在遊戲設定匯出或匯入 JSON 存檔。匯出時，由你選擇儲存位置。分享成績時，遊戲會在本機產生成績卡，並透過 Android 將圖片提供給你選擇的應用程式。接收方會按其政策處理檔案。</p>
+      <h3>保留與刪除</h3>
+      <p>本機存檔會保留至被取代或刪除。要移除裝置上的遊戲資料，請在 Android 設定中清除 Arcabop 的儲存空間或解除安裝。請另外刪除系統備份、匯出檔和已分享的副本。清除快取可移除暫存的成績卡。</p>
+      <h3>網站與聯絡方式</h3>
+      <p>此頁由 GitHub Pages 託管。GitHub 會為保障安全記錄訪客的 IP 位址。 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noreferrer">GitHub 隱私權聲明</a></p>
+      <p>如有隱私問題、兒童資料疑慮或刪除要求，請來信。電郵服務會處理你的地址及信件內容，我們用這些資料回覆查詢。如需刪除往來電郵，請註明相關來信日期。請勿附上密碼或付款資料。</p>
+      <p><a href="mailto:omnione111.co@gmail.com">omnione111.co@gmail.com</a></p>
+      <a class="top" href="#top">↑ 回到頁首</a>
     </section>
 
     <section id="zh-cn" lang="zh-Hans">
-      <h2>简体中文</h2>
-      <p>Pocket Arcade 是一款以离线单机游玩为核心的小游戏合集。我们不要求注册账号，也不运营后台服务器收集您的个人数据。</p>
-
-      <h3>1. 仅保存在您设备本地的数据</h3>
-      <ul>
-        <li><strong>游戏进度与记录</strong>：已通关卡、获得星数、最佳成绩、每日挑战连胜记录、成就与本地记录，均仅保存在设备本地（<code>localStorage</code>）。</li>
-        <li><strong>偏好设置</strong>：显示语言、音效、背景音乐、触觉反馈、收藏列表，仅在本地使用。</li>
-        <li><strong>手动存档备份</strong>：您可在“设置”中导出或导入 JSON 备份文件。文件完全由您自行保管，除非您主动分享，本应用不会将其上传至任何外部服务器。</li>
-        <li><strong>Android 系统备份</strong>：Android 版本启用标准 <code>allowBackup</code>，若您的设备开启了系统备份，操作系统可能会备份本地存档。您随时可清除应用数据或卸载应用删除全部本地数据。</li>
-      </ul>
-
-      <h3>2. 我们不收集的数据</h3>
-      <p>本应用不要求注册或登录，不收集姓名、邮箱、电话、通讯录、精准定位、相机、麦克风或相册权限，也未集成第三方统计分析、崩溃上报或跨应用追踪 SDK。</p>
-
-      <h3>3. 商店版本说明</h3>
-      <div class="edition-box">
-        <p><strong>Google Play 版（<code>com.pocketarcade.app</code>）</strong></p>
-        <ul>
-          <li><strong>应用内购买</strong>：集成 Google Play Billing Library 提供一次性内购（如“解锁全部关卡”）。支付与订单信息由 Google Play 直接处理，本应用不会获取您的银行卡信息。为支持离线使用已购权益，本应用会在设备私有存储（<code>SharedPreferences</code>）缓存经签名校验的购买凭证，并在启动或返回前台时向 Google Play 核验状态。详见 <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google 隐私政策</a>。</li>
-          <li><strong>广告（默认版本未启用）</strong>：默认发布版本不含广告，也未编译任何广告 SDK。若未来版本启用广告，将通过 Google Mobile Ads（AdMob）与 Google UMP 按规征询隐私同意，并提供“广告隐私设置”与“移除广告”选项。</li>
-        </ul>
-      </div>
-      <div class="edition-box">
-        <p><strong>TapTap 版（<code>com.pocketarcade.taptap</code>）</strong></p>
-        <ul>
-          <li>TapTap 版完全不包含 Google Play 支付、任何广告 SDK、隐私弹窗 SDK 或在线排行榜功能；所有数据仅保存在设备本地，不会向外部服务器发送个人数据。</li>
-        </ul>
-      </div>
-
-      <h3>4. 儿童隐私</h3>
-      <p>Pocket Arcade 不会刻意收集任何年龄用户的个人身份信息。如家长或监护人对本政策有疑问，请通过下方邮箱联系我们。</p>
-
-      <h3>5. 联系方式</h3>
-      <p>如对本隐私政策有任何问题，请联系：<a href="mailto:omnione111.co@gmail.com">omnione111.co@gmail.com</a></p>
+      <h2><small>简体中文</small>隐私政策</h2>
+      <p>Arcabop 支持离线游玩，无需注册。Google Play 封闭测试版和 TapTap 版 1.0.180 均无广告或应用内购买。Google Play 测试版含有结算库，但未启用购买或查询收据的功能。</p>
+      <h3>游戏保存哪些数据？</h3>
+      <p>为了让你继续游戏，应用会在设备的应用专用空间保存进度、分数、星星、成就、收藏、挑战记录和偏好设置。Arcabop 不会将这些数据上传到开发者服务器，也没有集成第三方分析、崩溃报告或跨应用跟踪工具。游戏无需你的姓名，也无需访问联系人、位置、相机或麦克风。</p>
+      <h3>备份与分享</h3>
+      <p>Android 可根据系统设置备份或恢复数据。你可以在游戏设置中导出或导入 JSON 存档，并选择导出位置。分享成绩时，游戏会在本地生成成绩卡，并通过 Android 把图片提供给你选择的应用。接收方会按照自己的政策处理文件。</p>
+      <h3>保留与删除</h3>
+      <p>本地存档会保留至被替换或删除。如需移除设备上的游戏数据，请在 Android 设置中清除 Arcabop 的存储空间或卸载应用。请另外删除系统备份、导出文件及已分享的副本。清除缓存可移除临时成绩卡。</p>
+      <h3>网站与联系方式</h3>
+      <p>本页由 GitHub Pages 托管。GitHub 会出于安全目的记录访客的 IP 地址。 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noreferrer">GitHub 隐私声明</a></p>
+      <p>如有隐私问题、儿童数据方面的疑虑或删除请求，请发邮件联系我们。邮件服务会处理你的邮箱地址和邮件内容，我们用这些信息回复咨询。如需删除往来邮件，请注明相关邮件日期。请勿发送密码或付款信息。</p>
+      <p><a href="mailto:omnione111.co@gmail.com">omnione111.co@gmail.com</a></p>
+      <a class="top" href="#top">↑ 返回顶部</a>
     </section>
 
     <section id="en" lang="en">
-      <h2>English</h2>
-      <p>Pocket Arcade is an offline-first minigame collection. We do not require accounts and we do not operate a backend server to collect your personal data.</p>
+      <h2><small>English</small>Privacy Policy</h2>
+      <p>Arcabop works offline without an account. Version 1.0.180 on Google Play (closed test) and TapTap has no ads or in-app purchases. The Google Play build includes the billing library, but purchase and receipt checks are disabled.</p>
+      <h3>What the game saves</h3>
+      <p>To resume play, Arcabop keeps progress, scores, stars, achievements, favorites, challenge history and preferences in app-specific storage on your device. It does not upload these records to a developer server or include third-party analytics, crash reporting or cross-app tracking tools. Playing requires no name or access to contacts, location, camera or microphone.</p>
+      <h3>Backups and sharing</h3>
+      <p>Android may back up and restore data according to your settings. You can import or export a JSON save in Settings and choose where to save it. When you share a score, the game creates a scorecard locally and sends the image through Android to the app you choose. The receiving service handles files under its own policy.</p>
+      <h3>Retention and deletion</h3>
+      <p>Local saves remain until replaced or deleted. To remove game data from your device, clear Arcabop’s storage in Android settings or uninstall the app. Delete system backups, exported files and shared copies separately. Clearing the app cache removes temporary scorecards.</p>
+      <h3>This site and support</h3>
+      <p>GitHub Pages hosts this page. GitHub logs visitors’ IP addresses for security. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noreferrer">GitHub Privacy Statement</a></p>
+      <p>Email us about privacy, children’s data or deletion requests. Email providers process your address and message. We use them to respond. To request deletion of correspondence, include the date of your message. Please do not send passwords or payment details.</p>
+      <p><a href="mailto:omnione111.co@gmail.com">omnione111.co@gmail.com</a></p>
+      <a class="top" href="#top">↑ Back to top</a>
+    </section>
 
-      <h3>1. Data Stored Only on Your Device</h3>
-      <ul>
-        <li><strong>Gameplay progress &amp; records</strong>: Cleared campaign levels, stars, high scores, daily challenge streaks, achievements, and local records are stored locally on your device (<code>localStorage</code>).</li>
-        <li><strong>Preferences</strong>: Display language, sound effects, background music, haptic feedback, favorites; used only on your device.</li>
-        <li><strong>Manual save backup</strong>: You can export or import a JSON backup file in Settings. The file stays under your control and is never sent anywhere by Pocket Arcade unless you share it yourself.</li>
-        <li><strong>Android system backup</strong>: The Android app enables standard <code>allowBackup</code>. If Android Auto Backup is enabled on your device, Android may back up local app data according to your device settings. You can delete all local data anytime by clearing app storage or uninstalling the app.</li>
-      </ul>
+    <section id="ja" lang="ja">
+      <h2><small>日本語</small>プライバシーポリシー</h2>
+      <p>Arcabop はアカウント登録なしでオフラインで遊べます。Google Play のクローズドテスト版と TapTap 版（いずれも 1.0.180）には、広告もアプリ内購入もありません。Google Play 版には課金ライブラリが含まれますが、購入機能と購入履歴の照会は無効です。</p>
+      <h3>ゲームが保存するデータ</h3>
+      <p>続きから遊べるように、進行状況、スコア、スター、実績、お気に入り、チャレンジの履歴、設定を端末のアプリ専用領域に保存します。これらのデータは開発者のサーバーには送信されません。第三者のアクセス解析、クラッシュ報告、アプリをまたぐ追跡ツールは組み込んでいません。氏名の入力や、連絡先、位置情報、カメラ、マイクへのアクセスは不要です。</p>
+      <h3>バックアップと共有</h3>
+      <p>端末の設定に応じて、Android がデータをバックアップ、復元する場合があります。ゲームの設定で JSON 形式のセーブデータを読み込んだり、保存先を選んで書き出したりできます。スコアを共有すると、端末上で作成したスコアカードの画像が Android を通じて選択したアプリに渡されます。受け取り先のサービスには、そのサービスのポリシーが適用されます。</p>
+      <h3>保存期間と削除</h3>
+      <p>端末のセーブデータは上書きまたは削除するまで残ります。削除するには、Android の設定で Arcabop のストレージを消去するか、アプリをアンインストールしてください。システムのバックアップ、書き出したファイル、共有済みのコピーは別途削除してください。一時保存されたスコアカードはキャッシュの消去で削除できます。</p>
+      <h3>このサイトとお問い合わせ</h3>
+      <p>このページは GitHub Pages で公開しています。GitHub はセキュリティのため、訪問者の IP アドレスを記録します。 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noreferrer">GitHub プライバシー声明</a></p>
+      <p>プライバシーやお子様のデータに関するご質問、削除のご依頼はメールでご連絡ください。メールサービスがアドレスと本文を処理します。当方はお問い合わせへの対応に利用します。メールの削除をご希望の場合は送信日をお知らせください。パスワードや支払い情報は送らないでください。</p>
+      <p><a href="mailto:omnione111.co@gmail.com">omnione111.co@gmail.com</a></p>
+      <a class="top" href="#top">↑ ページ上部へ</a>
+    </section>
 
-      <h3>2. Data We Do Not Collect</h3>
-      <p>We do not require login, do not collect names, emails, phone numbers, contacts, precise location, camera, microphone, or photo access, and do not bundle third-party analytics, crash-reporting, or cross-app tracking SDKs.</p>
-
-      <h3>3. Differences by Store Edition</h3>
-      <div class="edition-box">
-        <p><strong>Google Play Edition (<code>com.pocketarcade.app</code>)</strong></p>
-        <ul>
-          <li><strong>In-app purchases</strong>: Uses Google Play Billing Library for optional one-time purchases (such as <em>Unlock all levels</em>). Payments are processed directly by Google Play; Pocket Arcade never accesses your card details. Verified signed purchase receipts are cached in private device storage (<code>SharedPreferences</code>) so unlocked levels work offline, and ownership is refreshed with Google Play on launch and resume. See <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a>.</li>
-          <li><strong>Ads (disabled in the default build)</strong>: The default release build contains no ads and no advertising SDK. If a future Google Play build enables ads, it will use Google Mobile Ads (AdMob) and Google UMP to obtain required consent, expose <em>Ad privacy choices</em> in Settings, and offer a <em>Remove ads</em> purchase.</li>
-        </ul>
-      </div>
-      <div class="edition-box">
-        <p><strong>TapTap Edition (<code>com.pocketarcade.taptap</code>)</strong></p>
-        <ul>
-          <li>The TapTap edition contains no Google Play Billing, no advertising SDK, no consent SDK, and no online leaderboards. All progress and preferences stay strictly on your device.</li>
-        </ul>
-      </div>
-
-      <h3>4. Children's Privacy</h3>
-      <p>Pocket Arcade does not knowingly collect personally identifiable information from users of any age. Parents or guardians with questions may contact us at the address below.</p>
-
-      <h3>5. Contact</h3>
-      <p>Questions about this privacy policy? Contact: <a href="mailto:omnione111.co@gmail.com">omnione111.co@gmail.com</a></p>
+    <section id="es" lang="es">
+      <h2><small>Español</small>Política de privacidad</h2>
+      <p>Puedes jugar a Arcabop sin conexión y sin crear una cuenta. La versión 1.0.180 de Google Play (prueba cerrada) y de TapTap no incluye anuncios ni compras dentro de la aplicación. La versión de Google Play incluye la biblioteca de facturación, pero las compras y la consulta de recibos están desactivadas.</p>
+      <h3>Qué guarda el juego</h3>
+      <p>Para que puedas retomar la partida, Arcabop guarda el progreso, las puntuaciones, las estrellas, los logros, los favoritos, el historial de retos y los ajustes en el espacio de la aplicación en tu dispositivo. No envía estos datos a un servidor del desarrollador ni incorpora herramientas de terceros para análisis, informes de fallos o seguimiento entre aplicaciones. No necesitas indicar tu nombre ni dar acceso a tus contactos, ubicación, cámara o micrófono.</p>
+      <h3>Copias de seguridad y archivos compartidos</h3>
+      <p>Según tus ajustes, Android puede crear y restaurar copias de seguridad. En Ajustes puedes importar o exportar partidas en formato JSON y elegir dónde guardarlas. Si compartes un resultado, el juego crea una tarjeta en tu dispositivo y envía la imagen a través de Android a la aplicación que elijas. El servicio receptor aplica su propia política.</p>
+      <h3>Conservación y eliminación</h3>
+      <p>Las partidas se conservan hasta que las sustituyas o las borres. Para eliminar los datos locales, borra el almacenamiento de Arcabop en los ajustes de Android o desinstala la aplicación. Elimina por separado las copias de seguridad del sistema, los archivos exportados y las copias compartidas. Al borrar la caché se eliminan las tarjetas temporales.</p>
+      <h3>Este sitio y cómo contactarnos</h3>
+      <p>GitHub Pages aloja esta página. GitHub registra las direcciones IP de los visitantes por motivos de seguridad. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noreferrer">Declaración de privacidad de GitHub</a></p>
+      <p>Escríbenos si tienes dudas sobre privacidad o datos de menores, o si quieres solicitar la eliminación de datos. Los servicios de correo procesan tu dirección y mensaje. Los usamos para responder. Para solicitar que eliminemos un correo, indica la fecha del mensaje. No envíes contraseñas ni datos de pago.</p>
+      <p><a href="mailto:omnione111.co@gmail.com">omnione111.co@gmail.com</a></p>
+      <a class="top" href="#top">↑ Volver arriba</a>
     </section>
   </main>
 </body>
